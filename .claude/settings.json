@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "deny": [
+      "Edit(AGENTS.md)",
+      "Edit(CLAUDE.md)",
+      "Edit(GEMINI.md)",
+      "Edit(GROK.md)",
+      "Edit(MINIMAX.md)",
+      "Edit(.github/**)",
+      "Edit(.gemini/**)",
+      "Edit(.claude/**)",
+      "Edit(.ai/scripts/**)",
+      "Bash(git push --force:*)",
+      "Bash(git push -f:*)",
+      "Bash(git push origin main:*)"
+    ]
+  }
+}
